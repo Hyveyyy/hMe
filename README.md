@@ -1,7 +1,7 @@
 https://streamable.com/3q8ofc
 
 
-hCombined — Overhead /me, Emojis & Idle Actions
+hMe — Overhead /me, Emojis & Idle Actions
 
 A lightweight and optimized FiveM script that enhances player interactions with:
 
