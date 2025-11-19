@@ -1,0 +1,9 @@
+fx_version 'cerulean'
+game 'gta5'
+
+author 'Hyveyyy'
+description 'hMe - Overhead chat messages'
+
+shared_script 'config.lua'
+client_script 'client.lua'
+server_script 'server.lua'
